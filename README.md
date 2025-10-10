@@ -14,7 +14,7 @@ This project showcases my web development skills — including front-end design,
 - **HTML5**  
 - **CSS3**  
 - **Bootstrap 5**  
-- **JavaScript (basic interactivity)**  
+  
 
 ---
 
