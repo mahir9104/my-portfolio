@@ -20,13 +20,13 @@ I enjoy crafting visually appealing and user-friendly websites with modern front
 ---
 
 ## 🚀 Live Demo
-🔗 [View Portfolio Live](https://mahir9104.github.io/Portfolio-Website/)
+🔗 [View Portfolio Live](https://mahir9104.github.io/my-portfolio/)
 
 ---
 
 ## 💻 Source Code
 Explore the complete source code here:  
-👉 [Portfolio – GitHub Repository](https://github.com/mahir9104/Portfolio-Website)
+👉 [Portfolio – GitHub Repository](https://github.com/mahir9104/my-portfolio)
 
 ---
 
